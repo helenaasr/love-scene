@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>💚</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+  <div id="palco">
+    <div id="cenario-wrap">
+      <div id="cenario">
+
+        <img src="img/objetos/ned.png" alt="bonequinho do ned" id="ned">
+        <img src="img/objetos/hollow.png" alt="bonequinho hollow" id="hollow">
+
+        <img src="img/objetos/morgana.png" alt="morgana persona 5" id="morgana">
+
+        <img src="img/objetos/calcifer.png" alt="calcifer" id="calcifer">
+
+        <img src="img/objetos/envelope.png" alt="envelope" id="envelope">
+
+        <img src="img/objetos/prateleira-1.png" alt="Prateleira" id="prateleira-1">
+
+
+        <img src="img/objetos/objeto-2.png" alt="Planta pendente" id="planta-pendente-2" />
+        <img src="img/objetos/objeto-3.png" alt="Planta pendente" id="planta-pendente-1" />
+
+
+        <div id="parede-albuns">
+          <button class="album" data-album="1">
+            <img src="img/albuns/album-1.png" alt="Álbum 1">
+          </button>
+
+          <button class="album" data-album="2">
+            <img src="img/albuns/album-2.png" alt="Álbum 2">
+          </button>
+
+          <button class="album" data-album="3">
+            <img src="img/albuns/album-3.png" alt="Álbum 3">
+          </button>
+
+          <button class="album" data-album="4">
+            <img src="img/albuns/album-4.png" alt="Álbum 4">
+          </button>
+
+          <button class="album" data-album="5">
+            <img src="img/albuns/album-5.png" alt="Álbum 5">
+          </button>
+
+          <button class="album" data-album="6">
+            <img src="img/albuns/album-6.png" alt="Álbum 6">
+          </button>
+        </div>
+
+
+
+        <button id="botao-vitrola">
+          <img src="img/vitrolas/vitrola-lisa.png" alt="Vitrola" id="vitrola" />
+        </button>
+        <div id="notas"></div>
+        <img src="img/objetos/objeto-1.png" alt="Planta" id="planta-costela">
+        <div id="fala-planta" class="fala escondido"></div>
+
+
+        <button id="quadro-parede" class="quadro" aria-label="Abrir álbum de fotos">
+          <img src="img/objetos/quadro-parede.png" alt="Quadro de fotos">
+        </button>
+
+
+        <div id="overlay-album" class="overlay escondido" aria-hidden="true">
+          <div class="album-card polaroid-card" role="dialog" aria-modal="true">
+            <button id="fechar-album" class="fechar-modal" aria-label="Fechar">×</button>
+
+            <div class="album-topo">
+              <button id="prev-foto" class="btn-album" aria-label="Foto anterior">◀</button>
+              <div id="contador-album" class="contador-album">1/1</div>
+              <button id="next-foto" class="btn-album" aria-label="Próxima foto">▶</button>
+            </div>
+
+            <div class="polaroid">
+              <img id="foto-album" class="polaroid-foto" src="" alt="Foto do álbum">
+              <div id="legenda-album" class="polaroid-legenda"></div>
+            </div>
+          </div>
+        </div>
+
+        <img src="img/objetos/bandeira.png" id="bandeira">
+
+        <img src="img/objetos/lampada-teto.png" id="lampada-teto" alt="Lâmpada do teto">
+        <img src="img/objetos/interruptor.png" id="interruptor" alt="Interruptor">
+        <img src="img/objetos/lampada-chao.png" id="lampada-chao" alt="Luminária de chão">
+
+
+        <div id="escurecer"></div>
+        <div id="luz-chao"></div>
+
+
+
+        <div id="cursor"></div>
+
+        <div id="folhas"></div>
+
+        <div id="overlay-carta" class="overlay escondido" aria-hidden="true">
+          <div class="carta" role="dialog" aria-modal="true">
+            <button id="fechar-carta" class="fechar-carta" aria-label="Fechar">×</button>
+            <h2 id="carta-titulo">Cartinha</h2>
+            <p id="carta-texto"></p>
+          </div>
+        </div>
+        <div id="escurecer"></div>
+        <div id="ambiente-quente"></div>
+        <div id="luz-chao"></div>
+        <div id="particulas-bandeira"></div>
+
+        <div id="contador-bandeira" class="contador-bandeira escondido"></div>
+
+        <div id="overlay-print" class="overlay escondido" aria-hidden="true">
+          <div class="print-card" role="dialog" aria-modal="true">
+            <button id="fechar-print" class="fechar-print" aria-label="Fechar">×</button>
+            <img src="img/objetos/print-1.png" id="img-print" alt="Print" />
+          </div>
+        </div>
+        <img src="img/objetos/mesa-pc.png" alt="Mesa" id="mesa">
+
+
+        <img src="img/objetos/notebook.png" alt="Notebook" id="notebook">
+
+
+        <div id="overlay-game" class="overlay escondido" aria-hidden="true">
+          <div class="game-card" role="dialog" aria-modal="true">
+            <button id="fechar-game" class="fechar-game" aria-label="Fechar">×</button>
+
+            <div class="game-topo">
+              <div class="game-titulo">joguinho da memória</div>
+              <div id="game-status" class="game-status">0/6 pares</div>
+            </div>
+
+            <div id="grid-memoria" class="grid-memoria" aria-label="Cartas do jogo"></div>
+
+            <div id="game-final" class="game-final escondido">
+              <div class="game-win">os seus estáticos clássicos</div>
+              <button id="btn-ver-prints-game" class="btn-ver-prints-game">aconteceu assim</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="overlay-prints" class="overlay escondido" aria-hidden="true">
+          <div class="prints-card" role="dialog" aria-modal="true">
+            <button id="fechar-prints" class="fechar-game" aria-label="Fechar">×</button>
+
+            <div class="prints-topo">
+              <button id="prev-print" class="btn-album" aria-label="Anterior">◀</button>
+              <div id="contador-prints" class="contador-album">1/1</div>
+              <button id="next-print" class="btn-album" aria-label="Próximo">▶</button>
+            </div>
+
+            <img id="img-prints" class="prints-img" src="" alt="Print do twitter">
+          </div>
+        </div>
+
+        <div id="poltrona-gato">
+          <img src="img/objetos/poltrona-gato.png" alt="Poltrona com gatinho dormindo">
+
+        </div>
+
+
+        <audio id="audio-ronrom-poltrona" src="music/ronrom.mp3" preload="auto"></audio>
+
+        <div id="overlay-sudoku" class="overlay escondido" aria-hidden="true">
+          <div class="sudoku-card" role="dialog" aria-modal="true">
+            <button id="fechar-sudoku" class="fechar-mini" aria-label="Fechar">×</button>
+
+            <div class="sudoku-topo">
+              <div class="sudoku-titulo">sudoku do gatinho</div>
+              <div id="sudoku-msg" class="sudoku-msg">preenche com 1–9 ✨</div>
+            </div>
+
+            <div id="sudoku-grid" class="sudoku-grid" aria-label="Sudoku"></div>
+
+            <div class="sudoku-botoes">
+              <button id="sudoku-limpar" class="sudoku-btn">limpar</button>
+              <button id="sudoku-verificar" class="sudoku-btn">verificar</button>
+            </div>
+          </div>
+        </div>
+
+
+        <div id="xicara">
+          <img src="img/objetos/xicara.png" alt="Xícara" />
+          <div class="fumaca"></div>
+          <div class="fumaca"></div>
+          <div class="fumaca"></div>
+
+
+        </div>
+        <img src="img/objetos/relogio.png" alt="Relógio" id="relogio">
+
+        <div id="overlay-relogio" class="overlay escondido" aria-hidden="true">
+          <div class="relogio-card" role="dialog" aria-modal="true">
+            <button id="fechar-relogio" class="fechar-mini" aria-label="Fechar">×</button>
+
+            <div class="relogio-hora" id="relogio-hora">00:00</div>
+            <div class="relogio-frase" id="relogio-frase"></div>
+          </div>
+        </div>
+
+        <div id="gato-mesa">
+          <img src="img/objetos/apolo.png" alt="Apolo dormindo">
+          <div class="zzz">zZz</div>
+          <div class="zzz">Zzz</div>
+          <div class="zzz">zZz</div>
+        </div>
+
+        <img src="img/objetos/album.png" alt="Livro álbum" id="livro-album">
+
+
+        <div id="overlay-livro" class="overlay escondido" aria-hidden="true">
+          <div class="album-card polaroid-card" role="dialog" aria-modal="true">
+            <button id="fechar-livro" class="fechar-mini" aria-label="Fechar">×</button>
+
+            <div class="album-topo">
+              <button id="prev-livro" class="btn-album" aria-label="Foto anterior">◀</button>
+              <div id="contador-livro" class="contador-album">1/1</div>
+              <button id="next-livro" class="btn-album" aria-label="Próxima foto">▶</button>
+            </div>
+
+            <div class="polaroid">
+              <img id="foto-livro" class="polaroid-foto" src="" alt="Foto do álbum do livro">
+              <div id="legenda-livro" class="polaroid-legenda"></div>
+            </div>
+          </div>
+        </div>
+
+        <img src="img/objetos/prateleira-2.png" alt="Prateleira menor" id="prateleira-2">
+        <img src="img/objetos/objeto-4.png" alt="Plantinha da mesa" id="planta-mesa">
+
+        <audio id="audio-ronrom" src="music/ronrom.mp3" preload="auto"></audio>
+
+        <div id="hud-platina" aria-label="HUD de progresso">
+          <button id="btn-conquistas" type="button" aria-label="Abrir conquistas">
+            <span class="hud-linha">⭐ <span id="hud-moedas">0</span></span>
+            <span class="hud-linha">🏆 <span id="hud-trofeus">0</span>/<span id="hud-total">0</span></span>
+          </button>
+        </div>
+
+
+        <div id="toasts"></div>
+
+
+        <div id="coins-layer" aria-hidden="true"></div>
+
+
+        <div id="overlay-conquistas" class="overlay escondido" aria-hidden="true">
+          <div class="conq-card" role="dialog" aria-modal="true" aria-label="Conquistas">
+            <button id="fechar-conquistas" class="fechar-mini" aria-label="Fechar">×</button>
+
+            <div class="conq-topo">
+              <div class="conq-titulo">conquistas</div>
+              <div class="conq-sub">
+                ⭐ <span id="conq-moedas">⭐</span> • 🏆 <span id="conq-progresso">0/0</span>
+              </div>
+            </div>
+
+            <div id="conq-lista" class="conq-lista"></div>
+          </div>
+        </div>
+
+        <div id="overlay-musicquiz" class="overlay escondido" aria-hidden="true">
+          <div class="mq-card" role="dialog" aria-modal="true" aria-label="Quiz da Vitrola">
+            <button id="mq-fechar" class="fechar-mini" aria-label="Fechar">×</button>
+
+            <div class="mq-topo">
+              <div class="mq-titulo">🎶 quiz da vitrola</div>
+              <div class="mq-sub">
+                <span id="mq-round">round 1/5</span> •
+                <span id="mq-erros">erros 0/1</span> •
+                <span id="mq-tempo">0.0s</span>
+              </div>
+            </div>
+
+            <div class="mq-centro">
+              <button id="mq-tocar" class="mq-btn" type="button">▶ ouvir trecho</button>
+              <div id="mq-msg" class="mq-msg">ouve e escolhe o álbum certo ✨</div>
+            </div>
+
+            <div id="mq-opcoes" class="mq-opcoes"></div>
+          </div>
+        </div>
+
+
+        <div id="cat-timer" class="cat-timer escondido" aria-hidden="true">
+          <div class="ct-title">🐾 carinho perfeito</div>
+          <div class="ct-bar">
+            <div id="ct-sweet" class="ct-sweet"></div>
+            <div id="ct-cursor" class="ct-cursor"></div>
+          </div>
+          <div class="ct-sub">
+            <span id="ct-streak">sequência: 0</span>
+            <span id="ct-mode">modo: normal</span>
+          </div>
+          <div id="ct-tip" class="ct-tip">tira o mouse do gatinho na faixa ⭐</div>
+        </div>
+      </div>
+    </div>
+
+
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
