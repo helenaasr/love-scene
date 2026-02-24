@@ -68,7 +68,7 @@ Achievements include:
 
 - Perfect run  
 - Fast completion  
-- Mild ego boost  
+
 
 ---
 
